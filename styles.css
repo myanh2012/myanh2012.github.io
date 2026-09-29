@@ -121,61 +121,146 @@ h1{
 
 /*------------RESUME----------*/
 .resume {
-   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif ; 
-   padding : 20px 20px;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  padding: 20px 40px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
-.resume h2{
-    font-size: 20px;
+.resume-download {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 40px auto;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.resume-download:hover {
+  color: #b2c1f4;
+}
+
+.section {
+  margin-bottom: 35px;
+}
+
+.section-title {
+  font-size: 22px;
+  border-bottom: 1px solid black;
+  padding-bottom: 5px;
+}
+
+.entry {
+  margin-bottom: 30px;
+}
+
+.entry-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.entry-title {
+  margin-bottom: 5px;
+}
+
+.entry-date {
+  font-weight: bold;
+}
+
+.entry-info {
+  margin-top: 0;
+  font-style: italic;
+}
+
+.entry-description {
+  line-height: 1.5;
+}
+
+.entry-description li {
+  margin-bottom: 8px;
+}
+
+.skills-list {
+  line-height: 1.7;
 }
     
 /*------------CONTACT----------*/
-.contact{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center; 
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    padding:  80px 20px 100px 20px ;
-    text-align: center;
-    gap: 15px; 
-    background-color: #ebeef7; 
-    border-radius: 25px;
-    max-width: 500px;
-    margin: 0 auto; 
-    max-height: 200px;
-    margin-top: 125px;
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  background-color: #ebeef7;
+  border-radius: 25px;
+
+  max-width: 550px;
+  margin: 80px auto;
+  padding: 40px;
+
+  text-align: center;
 }
+
+.contact .page-title {
+  font-size: 30px;
+  margin: 0 0 5px 0;
+}
+
+.contact p {
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
 .contact form {
-    display: flex;
-    flex-direction: column;
-    width: 90%;
-    
-}
-
-.contact h1{
-    font-size: 25px;
-    margin-bottom: 0px;
-    font-weight: 90;
-
+  display: flex;
+  flex-direction: column;
+  width: 90%;
 }
 
 .contact label {
-    margin-bottom: 5px;
-    text-align: left;
-    margin-top: 10px;
-    margin-bottom: 10px;
+  text-align: left;
+  margin-top: 15px;
+  margin-bottom: 5px;
 }
 
-input[type="text"], input[type ="email"],textarea{
-    width: 100%;
-    padding: 10px;
-    border-radius: 5px;
-    border: 1px solid #b8d1eb;
-    
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+
+  border-radius: 5px;
+  border: 1px solid #b8d1eb;
+
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  box-sizing: border-box;
 }
 
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
 
+input[type="submit"] {
+  margin-top: 20px;
+  padding: 10px;
+
+  border: none;
+  border-radius: 5px;
+
+  background-color: white;
+
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #b2c1f4;
+}
 
 
 
@@ -188,9 +273,67 @@ input[type="text"], input[type ="email"],textarea{
 }
 
 /*------------NOTICE------------*/
-.notice{
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-size: 28px;
-    text-align: end;
-    padding: 250px 20px;
+.notice {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+/*------------PORTFOLIO----------*/
+.page-title {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 30px;
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 30px;
+}
+
+.project {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 35px;
+
+  background-color: #ebeef7;
+  border-radius: 25px;
+
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.project img {
+  width: 400px;
+  max-width: 50%;
+  border-radius: 15px;
+}
+
+.project-details {
+  max-width: 400px;
+}
+
+.project-name {
+  font-size: 25px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.project-description {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.project-details a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.project-details a:hover {
+  color: #b2c1f4;
 }

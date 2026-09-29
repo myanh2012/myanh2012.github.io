@@ -1,75 +1,275 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>resume</title>
-        <link rel="stylesheet" href="styles.css">
+  <head>
+    <title>Resume</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
 
-    
-    </head>
-    <body>
-        <header> 
-        </header>
-        
-        <main>
-            <nav class ="navbar", style="display: flex; justify-content: space-between; align-items: center;padding: 15px 30px;">
-            <!-- Left-aligned item -->
-            <ul class= "navbar-left" style="list-style: none; display: flex; margin: 0; padding: 0;">
-                <li><a href="index.html" style="text-decoration: none;">Myanh Nguyen</a></li>
-                </ul>
+  <body>
 
-                <!-- Right-aligned items -->
-                <ul style="list-style: none; display: flex; gap: 20px; margin: 0; padding: 0;">
-                <li><a href= "index.html" style="text-decoration: none">Home</a></li>
-                <li><a href="blog.html" style="text-decoration: none;">Blog</a></li>
-                <li><a href="portfolio.html" style="text-decoration: none;">Portfolio</a></li>
-                <li><a href="resume.html" style="text-decoration: none;">Resume</a></li>
-                <li><a href="contact.html" style="text-decoration: none;">Contact</a></li>
-            </ul>
-            </nav>
+    <header>
+    </header>
 
-            <div class = 'resume'>
-                <section class = "section"></section>
-                    <h2 class = "section-title">Education</h2>
-                    <p>Cal poly</p>
-                    <p>De Anza</p>
-                
-                <section class = "section"></section>
-                    <h2 class = "section-title">Experience</h2>
-                    <p>CompTech</p>
-                    <p>Olive Garden</p>
+    <nav class="navbar">
 
-                <section class = "section"></section>
-                    <h2 class = "section-title">Skills</h2>
-                
-                <section class = "section"></section>
-                    <h2 class = "section-title">Projects</h2>
+      <!-- Left-aligned item -->
+      <ul class="navbar-left">
+        <li><a href="index.html">Myanh Nguyen</a></li>
+      </ul>
 
-                <section class = "section"></section>
-                    <h2 class = "section-title">Coursework</h2>
+      <!-- Right-aligned items -->
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
 
-                <section class = "section"></section>
-                    <h2 class = "section-title">Activities</h2>
+    </nav>
 
-            
-                <section class = "section"></section>
-                    <h2 class = "section-title">Interest</h2>
 
-            
-                
+    <main>
+
+      <div class="resume">
+
+        <h1 class="page-title">Resume</h1>
+
+        <!-- Add your resume PDF to the main folder as resume.pdf -->
+        <a class="resume-download" href="resume.pdf" download>
+          Download Resume
+        </a>
+
+
+        <!-- EDUCATION -->
+        <section class="section">
+
+          <h2 class="section-title">Education</h2>
+
+          <div class="entry">
+
+            <div class="entry-heading">
+              <h3 class="entry-title">
+                California Polytechnic State University
+              </h3>
+
+              <p class="entry-date">
+                Expected May 2027
+              </p>
             </div>
-            
+
+            <p class="entry-info">
+              Bachelor of Science in Computer Science | GPA: 3.56
+            </p>
+
+          </div>
+
+          <div class="entry">
+
+            <div class="entry-heading">
+              <h3 class="entry-title">
+                De Anza College
+              </h3>
+
+              <p class="entry-date">
+                2023 - 2025
+              </p>
+            </div>
+
+          </div>
+
+        </section>
 
 
+        <!-- EXPERIENCE -->
+        <section class="section">
 
-            <!--
-            <secion>
-                <div class = "notice">Sorry, nothing to see here for now ... </div>
-            </secion>
-            -->
-            
-        </main>
+          <h2 class="section-title">Experience</h2>
 
-        <footer class="footer"> </footer>
+          <div class="entry">
 
-    </body>
+            <div class="entry-heading">
+
+              <h3 class="entry-title">
+                De Anza College
+              </h3>
+
+              <p class="entry-date">
+                2023 - 2025
+              </p>
+
+            </div>
+
+            <p class="entry-info">
+              IT Support Intern | San Jose, CA
+            </p>
+
+            <ul class="entry-description">
+              <li>
+                Troubleshot software and repaired hardware components
+                including SSDs, keyboards, batteries, and speakers,
+                and updated operating systems and drivers.
+              </li>
+
+              <li>
+                Performed basic soldering and rework including connector
+                reflow and lead repair, documented fixes, and closed
+                tickets using checklists.
+              </li>
+            </ul>
+
+          </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="section">
+
+          <h2 class="section-title">Projects</h2>
+
+
+          <div class="entry">
+
+            <h3 class="entry-title">
+              Full-Stack Journal App
+            </h3>
+
+            <p class="entry-info">
+              React, Express, MongoDB Atlas, JWT, Mongoose
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Built an authenticated journaling web app with signup
+                and login using JWT and protected routes.
+              </li>
+
+              <li>
+                Implemented full CRUD functionality for journal entries
+                with React Router navigation and responsive state updates.
+              </li>
+
+              <li>
+                Debugged integration issues involving CORS, JWT secret
+                configuration, and MongoDB connection handling.
+              </li>
+
+            </ul>
+
+          </div>
+
+
+          <div class="entry">
+
+            <h3 class="entry-title">
+              Cal Poly DataFest Finalist
+            </h3>
+
+            <p class="entry-info">
+              Python, R, SQL
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Analyzed healthcare datasets containing more than
+                6 million patient records to identify digital engagement
+                gaps among high-risk populations.
+              </li>
+
+              <li>
+                Identified relationships between MyChart activation
+                and telemedicine usage.
+              </li>
+
+              <li>
+                Performed statistical analysis including chi-square
+                testing and Cramer's V.
+              </li>
+
+              <li>
+                Designed data visualizations including radar charts
+                and heat maps to communicate findings to judges.
+              </li>
+
+            </ul>
+
+          </div>
+
+        </section>
+
+
+        <!-- RESEARCH -->
+        <section class="section">
+
+          <h2 class="section-title">Research</h2>
+
+          <div class="entry">
+
+            <h3 class="entry-title">
+              Anti-Abuse by Design
+            </h3>
+
+            <p class="entry-info">
+              Technology Misuse Research | Python, Data Visualization
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Developed a framework of ten design principles for
+                reducing technology misuse and abuse.
+              </li>
+
+              <li>
+                Analyzed documented misuse involving AirTags,
+                AI voice cloning, phishing, and digital identity systems.
+              </li>
+
+              <li>
+                Evaluated abuse mechanisms, design weaknesses,
+                harm outcomes, and potential mitigations across cases.
+              </li>
+
+              <li>
+                Created a case-study heat map to compare how design
+                principles were applied or violated across technologies.
+              </li>
+
+            </ul>
+
+          </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="section">
+
+          <h2 class="section-title">Skills</h2>
+
+          <ul class="skills-list">
+            <li>HTML / CSS / JavaScript</li>
+            <li>React</li>
+            <li>Express / Node.js</li>
+            <li>MongoDB</li>
+            <li>Python</li>
+            <li>R</li>
+            <li>SQL</li>
+            <li>Git / GitHub</li>
+          </ul>
+
+        </section>
+
+      </div>
+
+    </main>
+
+
+    <footer class="footer">
+    </footer>
+
+  </body>
 </html>
