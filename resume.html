@@ -1,33 +1,31 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume</title>
     <link rel="stylesheet" href="styles.css">
   </head>
 
   <body>
 
-    <header>
-    </header>
-
     <nav class="navbar">
 
-      <!-- Left-aligned item -->
       <ul class="navbar-left">
         <li><a href="index.html">Myanh Nguyen</a></li>
       </ul>
 
-      <!-- Right-aligned items -->
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="resume.html">Resume</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="resume.html" aria-current="page">Resume</a></li>
+        <!-- <li><a href="contact.html">Contact</a></li> -->
       </ul>
 
     </nav>
-
 
     <main>
 
@@ -35,13 +33,15 @@
 
         <h1 class="page-title">Resume</h1>
 
-        <!-- Add your resume PDF to the main folder as resume.pdf -->
-        <a class="resume-download" href="resume.pdf" download>
-          Download Resume
+        <a class="resume-download"
+           href="Myanh-resume.pdf"
+           download>
+          Download Resume ↓
         </a>
 
 
         <!-- EDUCATION -->
+
         <section class="section">
 
           <h2 class="section-title">Education</h2>
@@ -49,6 +49,7 @@
           <div class="entry">
 
             <div class="entry-heading">
+
               <h3 class="entry-title">
                 California Polytechnic State University
               </h3>
@@ -56,25 +57,16 @@
               <p class="entry-date">
                 Expected May 2027
               </p>
+
             </div>
 
             <p class="entry-info">
               Bachelor of Science in Computer Science | GPA: 3.56
             </p>
 
-          </div>
-
-          <div class="entry">
-
-            <div class="entry-heading">
-              <h3 class="entry-title">
-                De Anza College
-              </h3>
-
-              <p class="entry-date">
-                2023 - 2025
-              </p>
-            </div>
+            <p class="entry-info">
+              San Luis Obispo, CA
+            </p>
 
           </div>
 
@@ -82,21 +74,20 @@
 
 
         <!-- EXPERIENCE -->
+
         <section class="section">
 
           <h2 class="section-title">Experience</h2>
+
+          <!-- DE ANZA -->
 
           <div class="entry">
 
             <div class="entry-heading">
 
-              <h3 class="entry-title">
-                De Anza College
-              </h3>
+              <h3 class="entry-title">De Anza College</h3>
 
-              <p class="entry-date">
-                2023 - 2025
-              </p>
+              <p class="entry-date">2023 - 2025</p>
 
             </div>
 
@@ -105,17 +96,46 @@
             </p>
 
             <ul class="entry-description">
-              <li>
-                Troubleshot software and repaired hardware components
-                including SSDs, keyboards, batteries, and speakers,
-                and updated operating systems and drivers.
-              </li>
 
               <li>
-                Performed basic soldering and rework including connector
-                reflow and lead repair, documented fixes, and closed
-                tickets using checklists.
+                Troubleshot software and repaired hardware
+                components including SSDs, keyboards, batteries,
+                and speakers, and updated operating systems
+                and drivers.
               </li>
+
+            </ul>
+
+          </div>
+
+
+          <!-- OLIVE GARDEN -->
+
+          <div class="entry">
+
+            <div class="entry-heading">
+
+              <h3 class="entry-title">
+                Olive Garden Restaurant
+              </h3>
+
+              <p class="entry-date">2022 - Present</p>
+
+            </div>
+
+            <p class="entry-info">
+              Server | Milpitas / San Luis Obispo, CA
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Ranked in the top 3 out of 70 servers for
+                performance for multiple months, received frequent
+                guest and manager commendations, and balanced
+                20 hours per week during coursework.
+              </li>
+
             </ul>
 
           </div>
@@ -124,10 +144,13 @@
 
 
         <!-- PROJECTS -->
+
         <section class="section">
 
           <h2 class="section-title">Projects</h2>
 
+
+          <!-- REFLEKT JOURNAL APP -->
 
           <div class="entry">
 
@@ -142,18 +165,66 @@
             <ul class="entry-description">
 
               <li>
-                Built an authenticated journaling web app with signup
-                and login using JWT and protected routes.
+                Built an authenticated journaling web app with
+                signup/login using JWT and protected routes.
+                Implemented middleware to verify tokens and
+                attach user identity server-side.
               </li>
 
               <li>
-                Implemented full CRUD functionality for journal entries
-                with React Router navigation and responsive state updates.
+                Implemented full CRUD functionality for journal
+                entries with React Router navigation and state
+                updates for a responsive UI.
               </li>
 
               <li>
-                Debugged integration issues involving CORS, JWT secret
-                configuration, and MongoDB connection handling.
+                Debugged and resolved integration issues including
+                CORS, JWT secret configuration, and MongoDB
+                connection string handling.
+              </li>
+
+            </ul>
+
+            <a href="https://github.com/elainalyons/csc-307-team-Pixels"
+               target="_blank"
+               rel="noopener noreferrer">
+              View on GitHub ↗
+            </a>
+
+          </div>
+
+
+          <!-- DATABASE SYSTEMS -->
+
+          <div class="entry">
+
+            <h3 class="entry-title">
+              Database Systems Project
+            </h3>
+
+            <p class="entry-info">MySQL</p>
+
+            <ul class="entry-description">
+
+              <li>
+                Built SQL stored procedures to automate grant
+                allocation, customer loyalty evaluation,
+                and order processing.
+              </li>
+
+              <li>
+                Implemented transaction control (COMMIT/ROLLBACK)
+                and validation logic to ensure data integrity.
+              </li>
+
+              <li>
+                Created triggers for audit logging and applied
+                tier-based discount logic for customers.
+              </li>
+
+              <li>
+                Wrote complex queries using joins, subqueries,
+                and aggregation across relational datasets.
               </li>
 
             </ul>
@@ -161,37 +232,71 @@
           </div>
 
 
+          <!-- ENROLLMENT TRENDS VISUALIZER -->
+
           <div class="entry">
 
             <h3 class="entry-title">
-              Cal Poly DataFest Finalist
+              Enrollment Trends Visualizer
             </h3>
 
             <p class="entry-info">
-              Python, R, SQL
+              Python, Tkinter, Matplotlib
             </p>
 
             <ul class="entry-description">
 
               <li>
-                Analyzed healthcare datasets containing more than
-                6 million patient records to identify digital engagement
-                gaps among high-risk populations.
+                Processed and validated CSV datasets to compute
+                yearly enrollment totals and analyze age-group trends.
               </li>
 
               <li>
-                Identified relationships between MyChart activation
-                and telemedicine usage.
+                Developed an interactive GUI with file selection
+                dialogs and dynamic filtering controls.
               </li>
 
               <li>
-                Performed statistical analysis including chi-square
-                testing and Cramer's V.
+                Rendered line and bar visualizations using
+                Matplotlib and implemented structured error
+                handling for invalid input cases.
+              </li>
+
+            </ul>
+
+          </div>
+
+
+          <!-- BMP IMAGE ROTATOR -->
+
+          <div class="entry">
+
+            <h3 class="entry-title">
+              BMP Image Rotator
+            </h3>
+
+            <p class="entry-info">
+              C/C++, POSIX, mmap
+            </p>
+
+            <ul class="entry-description">
+
+              <li>
+                Parsed 24-bit BMP headers and implemented pixel
+                rotation using inverse coordinate mapping with
+                proper row padding handling.
               </li>
 
               <li>
-                Designed data visualizations including radar charts
-                and heat maps to communicate findings to judges.
+                Parallelized image processing using fork(),
+                shared memory (mmap), and process synchronization
+                (wait()), improving computational efficiency.
+              </li>
+
+              <li>
+                Implemented input validation, error handling,
+                and performance timing to ensure robustness
+                and benchmark execution speed.
               </li>
 
             </ul>
@@ -201,64 +306,24 @@
         </section>
 
 
-        <!-- RESEARCH -->
+        <!-- TECHNICAL SKILLS -->
+
         <section class="section">
 
-          <h2 class="section-title">Research</h2>
-
-          <div class="entry">
-
-            <h3 class="entry-title">
-              Anti-Abuse by Design
-            </h3>
-
-            <p class="entry-info">
-              Technology Misuse Research | Python, Data Visualization
-            </p>
-
-            <ul class="entry-description">
-
-              <li>
-                Developed a framework of ten design principles for
-                reducing technology misuse and abuse.
-              </li>
-
-              <li>
-                Analyzed documented misuse involving AirTags,
-                AI voice cloning, phishing, and digital identity systems.
-              </li>
-
-              <li>
-                Evaluated abuse mechanisms, design weaknesses,
-                harm outcomes, and potential mitigations across cases.
-              </li>
-
-              <li>
-                Created a case-study heat map to compare how design
-                principles were applied or violated across technologies.
-              </li>
-
-            </ul>
-
-          </div>
-
-        </section>
-
-
-        <!-- SKILLS -->
-        <section class="section">
-
-          <h2 class="section-title">Skills</h2>
+          <h2 class="section-title">Technical Skills</h2>
 
           <ul class="skills-list">
-            <li>HTML / CSS / JavaScript</li>
-            <li>React</li>
-            <li>Express / Node.js</li>
-            <li>MongoDB</li>
-            <li>Python</li>
-            <li>R</li>
-            <li>SQL</li>
-            <li>Git / GitHub</li>
+
+            <li>
+              <strong>Languages:</strong>
+              C, C++, Java, Python, SQL, HTML, CSS, Assembly
+            </li>
+
+            <li>
+              <strong>Systems / Tools:</strong>
+              Git, VS Code, Microsoft Office
+            </li>
+
           </ul>
 
         </section>
@@ -267,9 +332,10 @@
 
     </main>
 
-
     <footer class="footer">
+      Made with love
     </footer>
 
   </body>
+
 </html>
