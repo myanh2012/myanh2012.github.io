@@ -1,0 +1,14 @@
+# macOS system files
+.DS_Store
+
+# Backup files
+backup/
+
+# Python environment
+.venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Secrets
+.env

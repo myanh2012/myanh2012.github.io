@@ -1,97 +1,266 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
     <link rel="stylesheet" href="styles.css">
   </head>
 
   <body>
 
-    <header>
-    </header>
-
-
     <nav class="navbar">
 
-      <!-- Left-aligned item -->
       <ul class="navbar-left">
         <li><a href="index.html">Myanh Nguyen</a></li>
       </ul>
 
-      <!-- Right-aligned items -->
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="blog.html">Blog</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
         <li><a href="resume.html">Resume</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <!-- <li><a href="contact.html">Contact</a></li> -->
       </ul>
 
     </nav>
 
+    <main class="portfolio-page">
 
-    <main>
+      <div class="portfolio-heading">
+        <h1 class="page-title">My Projects</h1>
+        <p>A collection of things I've built, explored, and learned.</p>
+      </div>
 
-      <h1 class="page-title">Portfolio</h1>
+      <section class="project-section">
+
+        <div class="project-grid">
+
+          <!-- EDUCATION DATA PROJECT -->
+          <article class="project-card">
+
+            <img class="project-thumbnail"
+                 src="images/education-dashboard.webp"
+                 alt="Interactive reading performance prediction dashboard">
+
+            <div class="project-details">
+
+              <h2 class="project-name">
+                Education Funding &amp; Reading Performance
+              </h2>
+
+              <p class="project-description">
+                An analysis exploring the relationship between education
+                funding, poverty, and student reading performance in the
+                United States. Includes an interactive dashboard for
+                exploring predictive features and model performance.
+              </p>
+
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>Pandas</li>
+                <li>Altair</li>
+                <li>Machine Learning</li>
+                <li>Data Cleaning</li>
+              </ul>
+
+              <div class="project-links">
+
+                <a href="https://2i2c.mybinder.org/v2/gh/myanh2012/Education-dashboard/main?urlpath=voila%2Frender%2Fdashboard.ipynb"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Interactive Dashboard ↗
+                </a>
+
+                <a href="Burgers-FinalProject.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Full Analysis ↗
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
 
 
-      <!-- PERSONAL WEBSITE -->
-      <section class="project">
+          <!-- DATAFEST -->
+          <article class="project-card">
 
-        <img
-          src="images/portfolio.png"
-          alt="Screenshot of my personal website"
-        >
+            <img class="project-thumbnail"
+                 src="images/datafest.webp"
+                 alt="Map of MyChart usage by census block group in Kansas">
 
-        <div class="project-details">
+            <div class="project-details">
 
-          <h2 class="project-name">
-            Personal Website
-          </h2>
+              <h2 class="project-name">
+                Cal Poly DataFest
+              </h2>
 
-          <p class="project-description">
-            A personal website created using HTML and CSS to showcase
-            my projects, resume, and contact information.
-          </p>
+              <p class="project-description">
+                A team project analyzing healthcare data to identify
+                digital engagement gaps and explore the relationship
+                between MyChart usage and telemedicine. Our team
+                was selected as a DataFest finalist.
+              </p>
 
-          <a
-            href="https://myanh2012.github.io"
-            target="_blank"
-          >
-            View Website
-          </a>
+              <ul class="project-tags">
+                <li>Python</li>
+                <li>R</li>
+                <li>SQL</li>
+                <li>Statistical Analysis</li>
+                <li>Data Visualization</li>
+              </ul>
+
+            </div>
+
+          </article>
+
+
+          <!-- REFLEKT JOURNAL -->
+          <article class="project-card">
+
+            <img class="project-thumbnail"
+                 src="images/reflekt.png"
+                 alt="Screenshot of Reflekt Journal App">
+
+            <div class="project-details">
+
+              <h2 class="project-name">
+                Reflekt Journal App
+              </h2>
+
+              <p class="project-description">
+                A full-stack journaling application with user
+                authentication, protected routes, calendar-based
+                journal entries, and complete create, read,
+                update, and delete functionality.
+              </p>
+
+              <ul class="project-tags">
+                <li>React</li>
+                <li>Express</li>
+                <li>MongoDB</li>
+                <li>Node.js</li>
+                <li>JWT</li>
+              </ul>
+
+              <div class="project-links">
+
+                <a href="https://github.com/elainalyons/csc-307-team-Pixels"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+
+                <!-- Enable when deployment is fixed
+                <a href="https://witty-desert-068c7511e.6.azurestaticapps.net/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Live Demo ↗
+                </a>
+                -->
+
+                <span class="project-status">
+                  Live demo under maintenance
+                </span>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- MOBS HUNT -->
+          <article class="project-card">
+
+            <img class="project-thumbnail"
+                 src="images/mobs-hunt.webp"
+                 alt="Mobs Hunt game screenshot">
+
+            <div class="project-details">
+
+              <h2 class="project-name">
+                Mobs Hunt
+              </h2>
+
+              <p class="project-description">
+                A first-person 3D game set in a forest environment,
+                where players explore their surroundings and hunt
+                mobs to complete their objective.
+              </p>
+
+              <ul class="project-tags">
+                <li>Game Development</li>
+                <li>3D Gameplay</li>
+                <li>Game Design</li>
+              </ul>
+
+              <div class="project-links">
+
+                <a href="https://variablenames.itch.io/mob-hunt"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                  Play Game ↗
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PERSONAL WEBSITE -->
+          <article class="project-card">
+
+            <img class="project-thumbnail"
+                 src="images/portfolio.png"
+                 alt="Screenshot of my personal website">
+
+            <div class="project-details">
+
+              <h2 class="project-name">
+                Personal Website
+              </h2>
+
+              <p class="project-description">
+                A personal website built to showcase my projects,
+                experiences, and the things I learn along the way.
+                An ongoing exploration of web development and design.
+              </p>
+
+              <ul class="project-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Responsive Design</li>
+                <li>GitHub Pages</li>
+              </ul>
+
+              <div class="project-links">
+
+                <a href="index.html">
+                  View Website ↗
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
 
         </div>
 
       </section>
 
+    </main>
 
-      <!-- JOURNAL APP -->
-      <section class="project">
+    <footer class="footer">
+      Made with love, updated on Dec 2026
+    </footer>
 
-        <img
-          src="images/reflekt.png"
-          alt="Screenshot of Reflekt journal application"
-        >
-
-        <div class="project-details">
-
-          <h2 class="project-name">
-            Reflekt Journal App
-          </h2>
-
-          <p class="project-description">
-            A full-stack journaling application with user authentication,
-            protected routes, calendar-based journal entries, and complete
-            create, read, update, and delete functionality.
-          </p>
-
-          <a
-            href="https://witty-desert-068c7511e.6.azurestaticapps.net/"
-          >
-            View Reflekt
-          </a>
-
-        </div>
-
-      </section>
+  </body>
+</html>
